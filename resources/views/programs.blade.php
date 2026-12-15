@@ -8,9 +8,9 @@
     <nav class="jump" aria-label="On this page">
         <div class="wrap">
             <a href="#library">Village library</a>
+            <a href="#library-gallery">Village library photos</a>
             <a href="#school">School books</a>
             <a href="#supplies">Study materials</a>
-            <a href="#library-gallery">Village library photos</a>
         </div>
     </nav>
 
@@ -37,6 +37,24 @@
                 'caption' => 'Concept illustration of the village library.',
             ],
         ])
+    </section>
+
+    <section class="section wrap rule-top" id="library-gallery" aria-labelledby="library-gallery-title">
+        <header class="section-head">
+            <h2 id="library-gallery-title">Village Library</h2>
+            <p>Children browse the bookshelves and sit at low tables to look through picture books.</p>
+        </header>
+
+        <div class="activity-gallery">
+            @foreach ([
+                '480801032_964537852526416_1302095071684886580_n.jpg' => 'A child reaches for a book while another looks at a picture book at a low table',
+                '480815119_964537905859744_2345709247879214877_n.jpg' => 'Three children gather by wooden bookshelves beside low reading tables',
+                '480833473_964537925859742_490505176682531006_n.jpg' => 'Two children browse the books on the bottom shelves',
+                '481258182_964537869193081_6659305348119195777_n.jpg' => 'A seated child holds up an open book while two others look through the shelves',
+            ] as $photo => $alt)
+                <img src="{{ asset('img/library/'.$photo) }}" alt="{{ $alt }}" width="573" height="1280" loading="lazy" decoding="async">
+            @endforeach
+        </div>
     </section>
 
     <section class="section tint" id="school" aria-labelledby="school-title">
@@ -82,24 +100,6 @@
                 <li>Other basic classroom supplies</li>
             </ul>
             <p><a class="text-link" href="{{ route('involved') }}#supplies">Give study materials <span aria-hidden="true">→</span></a></p>
-        </div>
-    </section>
-
-    <section class="section wrap rule-top" id="library-gallery" aria-labelledby="library-gallery-title">
-        <header class="section-head">
-            <h2 id="library-gallery-title">Village Library</h2>
-            <p>Children browse the bookshelves and sit at low tables to look through picture books.</p>
-        </header>
-
-        <div class="activity-gallery">
-            @foreach ([
-                '480801032_964537852526416_1302095071684886580_n.jpg' => 'A child reaches for a book while another looks at a picture book at a low table',
-                '480815119_964537905859744_2345709247879214877_n.jpg' => 'Three children gather by wooden bookshelves beside low reading tables',
-                '480833473_964537925859742_490505176682531006_n.jpg' => 'Two children browse the books on the bottom shelves',
-                '481258182_964537869193081_6659305348119195777_n.jpg' => 'A seated child holds up an open book while two others look through the shelves',
-            ] as $photo => $alt)
-                <img src="{{ asset('img/library/'.$photo) }}" alt="{{ $alt }}" width="573" height="1280" loading="lazy" decoding="async">
-            @endforeach
         </div>
     </section>
 
