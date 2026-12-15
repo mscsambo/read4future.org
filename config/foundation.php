@@ -18,7 +18,7 @@ return [
         'home-middle' => 'https://asiafoundation.org/wp-content/uploads/2026/09/Lets-Read_Cambodia-MoEYS_Lets-Read-and-Play_.jpg',
 
         // About Us (shows the library illustration until you add a photo)
-        'about-us' => 'https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSKLdbgXhEgEUqRXBTo11EWtoaKkVbFnuvgkaUKCV3Vy5UFz71k7QKxyRbt&s=10',
+        'about-us' => 'https://scontent.fpnh5-3.fna.fbcdn.net/v/t39.30808-6/500136909_1030182942628573_8931598860083622242_n.jpg?stp=dst-jpg_tt6&cstp=mx2048x1536&ctp=s2048x1536&_nc_cat=103&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=127cfc&_nc_eui2=AeHbK1978jPe_asdnEAyLcQtk4H66hzos-mTgfrqHOiz6e0mOPSrUEhkZLhMut3Jx51qnTfojyTP2-udoBfoBtdp&_nc_ohc=FsLQt2A-rf0Q7kNvwFvSw9p&_nc_oc=Adqic-neuvSG8fN8s2TZDHtUf1j-pWHNZVt15aWjAtlB_0GX0Tv4BYhId8taKnT4j6g&_nc_zt=23&_nc_ht=scontent.fpnh5-3.fna&_nc_gid=BLO4o0cLReItjKtXP0K8ew&_nc_ss=7b3a8&oh=00_AQWSYOR3pVOT8K5OoAC-RHNQLYHQd7RlRF0UKQqMQ7oYXA&oe=6B270D62',
 
         // Our Mission (shows the library illustration until you add a photo)
         'our-mission' => 'https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSKLdbgXhEgEUqRXBTo11EWtoaKkVbFnuvgkaUKCV3Vy5UFz71k7QKxyRbt&s=10',
