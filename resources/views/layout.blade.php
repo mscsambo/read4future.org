@@ -13,6 +13,7 @@
         'What We Do' => [
             ['Our Programmes', 'programs', ''],
             ['Village Library', 'programs', '#library'],
+            ['Village Library Activities', 'library-activities', ''],
             ['School Books', 'programs', '#school'],
             ['Study Materials', 'programs', '#supplies'],
         ],

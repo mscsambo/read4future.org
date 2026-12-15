@@ -29,6 +29,7 @@
                 </div>
             </div>
             <p><a class="button" href="{{ route('contact', ['topic' => 'books']) }}#message">Tell us about your books</a></p>
+            <p><a class="text-link" href="{{ route('library-activities') }}">See village library activities <span aria-hidden="true">→</span></a></p>
         </div>
     </section>
 

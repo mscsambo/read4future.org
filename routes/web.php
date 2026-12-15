@@ -7,6 +7,7 @@ Route::view('/', 'home')->name('home');
 Route::view('/our-mission', 'mission')->name('mission');
 Route::view('/our-impact', 'impact')->name('impact');
 Route::view('/what-we-do', 'programs')->name('programs');
+Route::view('/village-library-activities', 'library-activities')->name('library-activities');
 Route::view('/about-us', 'about')->name('about');
 Route::view('/our-founders', 'founders')->name('founders');
 Route::view('/get-involved', 'involved')->name('involved');

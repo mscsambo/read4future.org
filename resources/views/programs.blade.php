@@ -24,6 +24,7 @@
                 <li>Space to read alone or share a story with friends</li>
                 <li>A simple way to borrow and return books</li>
             </ul>
+            <p><a class="button" href="{{ route('library-activities') }}">See village library activities</a></p>
             <p><a class="text-link" href="{{ route('involved') }}#books">Share books for the library <span aria-hidden="true">→</span></a></p>
         </div>
         @include('partials.photo', [
