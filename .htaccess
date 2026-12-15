@@ -1,0 +1,12 @@
+# Used when the whole project sits inside public_html on shared hosting.
+# Only files in public/ can be reached; everything else goes to Laravel.
+Options -Indexes -MultiViews
+RewriteEngine On
+
+# Let the host verify the domain for its SSL certificate.
+RewriteRule ^\.well-known/ - [L]
+RewriteRule (^|/)\. - [F,L]
+
+RewriteCond %{DOCUMENT_ROOT}/public/$1 -f
+RewriteRule ^(.+)$ public/$1 [END]
+RewriteRule ^ public/index.php [END]
