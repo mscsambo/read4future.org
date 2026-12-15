@@ -30,7 +30,7 @@ return [
 
         // Get Involved
         'share-books' => 'https://naturalkhmerlanguage.wordpress.com/wp-content/uploads/2018/12/floating-garden-lowres-001.jpg?w=640',
-        'give-study-materials' => 'https://pacif-ics.com/wp-content/uploads/2024/06/depositphotos_162147310-stock-photo-school-and-office-supplies-school.webp',
+        'give-study-materials' => 'https://scontent.fpnh5-3.fna.fbcdn.net/v/t39.30808-6/500136909_1030182942628573_8931598860083622242_n.jpg?stp=dst-jpg_tt6&cstp=mx2048x1536&ctp=s2048x1536&_nc_cat=103&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=127cfc&_nc_eui2=AeHbK1978jPe_asdnEAyLcQtk4H66hzos-mTgfrqHOiz6e0mOPSrUEhkZLhMut3Jx51qnTfojyTP2-udoBfoBtdp&_nc_ohc=FsLQt2A-rf0Q7kNvwFvSw9p&_nc_oc=Adqic-neuvSG8fN8s2TZDHtUf1j-pWHNZVt15aWjAtlB_0GX0Tv4BYhId8taKnT4j6g&_nc_zt=23&_nc_ht=scontent.fpnh5-3.fna&_nc_gid=BLO4o0cLReItjKtXP0K8ew&_nc_ss=7b3a8&oh=00_AQWSYOR3pVOT8K5OoAC-RHNQLYHQd7RlRF0UKQqMQ7oYXA&oe=6B270D62',
         'give-your-time' => 'https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgX95JpqSmkEeqM87pY_3AssiT2y1sDpIIzD-MdDiJwh4qJqh73icowFITnsHXC68Wn4RwVh_BnTywgdwSqLwYzhfl7xPxmZQQ7VUawm9VunEeS2MhyPNEdnaz6Ex6s554uNXwvG5hGbLYW/s1600/IMG_1298.JPG',
     ],
 
