@@ -28,8 +28,10 @@
                     </ul>
                 </div>
             </div>
-            <p><a class="button" href="{{ route('contact', ['topic' => 'books']) }}#message">Tell us about your books</a></p>
-            <p><a class="text-link" href="{{ route('library-activities') }}">See village library activities <span aria-hidden="true">→</span></a></p>
+            <div class="actions">
+                <a class="button" href="{{ route('contact', ['topic' => 'books']) }}#message">Tell us about your books</a>
+                <a class="button button-outline" href="{{ route('library-activities') }}">See village library activities <span aria-hidden="true">→</span></a>
+            </div>
         </div>
     </section>
 
