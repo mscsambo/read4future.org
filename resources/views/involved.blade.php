@@ -6,7 +6,10 @@
 
 @section('page-content')
     <section class="section wrap photo-row" id="books" aria-labelledby="books-title">
-        @include('partials.photo', ['name' => 'share-books', 'alt' => 'Cover of a Khmer children’s storybook showing a person rowing a boat'])
+        <div class="photo">
+            <img src="{{ asset('img/book-sharing/480820625_964611202519081_1561534087804847648_n.jpg') }}"
+                 alt="Stacks of books with Khmer and English titles on a table" loading="lazy" decoding="async">
+        </div>
         <div class="prose">
             <h2 id="books-title">Share books</h2>
             <p>We welcome new and gently used children’s books in Khmer and English. They will become part of the village library, where children can read them or borrow them.</p>
