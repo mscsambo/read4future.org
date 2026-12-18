@@ -7,7 +7,7 @@
 @section('page-content')
     <nav class="jump" aria-label="On this page">
         <div class="wrap">
-            <a href="#doung-sopheak">Doung Sopheak</a>
+            <a href="#doung-sopheak">Chhorn Sambo</a>
             <a href="#tes-vireak">Tes Vireak</a>
             <a href="#mao-chanthou">Mao Chanthou</a>
             <a href="#shared-story">Our Shared Story</a>
@@ -18,7 +18,8 @@
     <section class="section" id="doung-sopheak" aria-labelledby="doung-sopheak-title">
         <div class="wrap founder-profile">
             <div class="founder-portrait">
-                <img src="{{ asset('foundation/founders/doung-sopheak.png') }}" alt="Doung Sopheak" width="1086" height="1448" loading="eager" decoding="async">
+                <img src="{{ asset('foundation/founders/doung-sopheak.png') }}?v={{ filemtime(public_path('foundation/founders/doung-sopheak.png')) }}"
+                     alt="Doung Sopheak" width="948" height="1138" loading="eager" decoding="async">
                 <blockquote class="founder-belief">
                     <p>“Every child deserves access to knowledge, regardless of where they are born or how much their family earns.”</p>
                     <cite>Doung Sopheak · Personal belief</cite>
