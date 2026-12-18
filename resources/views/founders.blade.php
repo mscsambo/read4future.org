@@ -7,7 +7,7 @@
 @section('page-content')
     <nav class="jump" aria-label="On this page">
         <div class="wrap">
-            <a href="#doung-sopheak">Chhorn Sambo</a>
+            <a href="#chhorn-sambo">Chhorn Sambo</a>
             <a href="#tes-vireak">Tes Vireak</a>
             <a href="#mao-chanthou">Mao Chanthou</a>
             <a href="#shared-story">Our Shared Story</a>
@@ -15,8 +15,8 @@
         </div>
     </nav>
 
-    <section class="section" id="doung-sopheak" aria-labelledby="doung-sopheak-title">
-        <div class="wrap founder-profile">
+    <section class="section" id="chhorn-sambo" aria-labelledby="chhorn-sambo-title">
+        <div class="wrap founder-profile" id="doung-sopheak">
             <div class="founder-portrait">
                 <img src="{{ asset('foundation/founders/doung-sopheak.png') }}?v={{ filemtime(public_path('foundation/founders/doung-sopheak.png')) }}"
                      alt="Chhorn Sambo" width="948" height="1138" loading="eager" decoding="async">
@@ -26,7 +26,7 @@
                 </blockquote>
             </div>
             <div class="prose founder-biography">
-                <h2 id="doung-sopheak-title">Chhorn Sambo</h2>
+                <h2 id="chhorn-sambo-title">Chhorn Sambo</h2>
                 <p class="lead">Building a Better Future Through Education</p>
                 <dl class="facts founder-facts">
                     <div><dt>Age</dt><dd>39 years old</dd></div>
