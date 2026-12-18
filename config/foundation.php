@@ -7,7 +7,7 @@ $donationUrl = env('FOUNDATION_DONATION_URL', env('RDX_DONATION_URL'));
 return [
     'name' => 'អង្គការអានដើម្បីអនាគត',
     'name_en' => 'Reading for the Future',
-    'registration_id' => '10039374433',
+    'registration_id' => '9859',
 
     // Photos for the Home, About Us, Our Mission, What We Do, and Get Involved pages. Paste a share link between the quotes.
     // Google Drive, Dropbox, and direct https image links work.
